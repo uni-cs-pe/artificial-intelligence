@@ -1,0 +1,4 @@
+# Con pythonpath = ".", las pruebas importan mundo y yanapay desde la raíz del repositorio.
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

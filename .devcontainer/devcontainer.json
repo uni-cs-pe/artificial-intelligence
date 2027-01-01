@@ -1,0 +1,12 @@
+{
+  "name": "Inteligencia Artificial",
+  "image": "ghcr.io/uni-cs-pe/ia:1",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "python.defaultInterpreterPath": "/opt/venv/bin/python"
+      }
+    }
+  }
+}

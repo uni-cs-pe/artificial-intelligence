@@ -1,0 +1,20 @@
+# Paquetes de Python del curso, con versión exacta. uv.lock fija además todas
+# sus dependencias: el contenedor y una instalación sin Docker tienen lo mismo.
+#
+# Para cambiar una versión: editarla aquí, correr `uv lock` en esta carpeta
+# (dentro del contenedor: `./env/run.sh uv lock --project env`) y reconstruir
+# la imagen con `./env/run.sh --rebuild`.
+[project]
+name = "artificial-intelligence-env"
+version = "1.0.0"
+description = "Entorno del curso de Inteligencia Artificial"
+requires-python = "==3.14.*"
+dependencies = [
+    "numpy==2.5.5",
+    "matplotlib==3.11.2",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+# No es un paquete: uv solo instala las dependencias.
+package = false
