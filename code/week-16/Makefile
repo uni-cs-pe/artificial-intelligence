@@ -6,7 +6,7 @@
 #   make clean    borra lo generado
 export PYTHONPATH := ../../projects:.
 
-SCRIPTS = rates.py label.py tradeoff.py
+SCRIPTS = rates.py label.py tradeoff.py feedback.py small.py rule.py sample.py privacy.py explain.py meals.py report.py
 
 .PHONY: run test figdata clean
 
@@ -18,6 +18,7 @@ test: run
 
 figdata:
 	python figdata.py
+	python figdata_notes.py
 
 clean:
 	rm -rf __pycache__ build

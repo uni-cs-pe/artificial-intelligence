@@ -8,7 +8,8 @@
 #   make clean    borra lo generado
 export PYTHONPATH := .:../../projects
 
-SCRIPTS = sensor.py structures.py gas.py separation.py orders.py reports.py
+SCRIPTS = sensor.py structures.py gas.py separation.py orders.py reports.py mornings.py blackout.py by_hand.py \
+          effects.py reach.py acting.py useful.py solved.py
 
 .PHONY: run test lab figdata clean
 

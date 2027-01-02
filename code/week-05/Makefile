@@ -8,7 +8,8 @@
 #   make clean    borra lo generado
 export PYTHONPATH := ../../projects
 
-SCRIPTS = trees.py tictactoe.py growth.py horizon.py depth.py
+SCRIPTS = trees.py tictactoe.py growth.py horizon.py depth.py piles.py windows.py delay.py rematch.py decisions.py \
+          clock.py transpositions.py coins.py
 
 .PHONY: run test lab figdata clean
 
@@ -23,6 +24,7 @@ lab:
 
 figdata:
 	python figdata.py
+	python figdata_notes.py
 
 clean:
 	rm -rf __pycache__ lab/__pycache__ solution/__pycache__ build
